@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data
+data/
+datasets/
+raw/
+processed/
+
+# Models
+checkpoints/
+models/
+*.pt
+*.pth
+*.ckpt
+
+# Outputs
+outputs/
+results/
+figures/
+
+# OS
+.DS_Store
+
+# Environment
+.venv/
+env/
